@@ -83,7 +83,7 @@ Access the InfluxDB database on `<SO AKS IP>:8086` or `localhost:8096` via [Infl
 After a simulation POST a `simulation_id` is returned, this can be used in a GET request to get the simulation status (progress) or in a DELETE request to terminate a simulation. Additionally a list of simulations can be retrieved.  
 ![openapi GET DELETE GET](https://github.com/dots-energy/simulation-orchestrator/blob/main/docs/images/openapi-get-delete-get.png)
 
-## Usage queue a simulation
+## Usage: queue a simulation
 In addition to running a single simulation, it is also possible to queue multiple simulations by doing a post request to the queue endpoint:
 ![openapi queue simulation](https://github.com/EES-TUe/dots-simulation-orchestrator/blob/main/docs/images/openapi-queue-post.png)
 
