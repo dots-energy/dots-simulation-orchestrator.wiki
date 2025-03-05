@@ -49,7 +49,7 @@ This script will do the following:
 For the SO the 'imagePullPolicy' is set to 'Always'. Furthermore, a password for the api user account `DotsUser` is generated and put in the Simulation Orchestrator container's environment variable.
 
 ### Deploy on local cluster
-Alternatively a local cluster could be used for testing, for instance [kind](https://kind.sigs.k8s.io/). With kind and [kubectl](https://kubernetes.io/docs/tasks/tools/) installed run [deploy_dots.sh](https://github.com/dots-energy/simulation-orchestrator/blob/main/k8s/deploy_dots.sh) but with the `-k` flag. This will result in the same steps as above but will start by creating a cluster. For more information, and a test POST body for a test simulation, see the [Simulation Orchestrator README](https://github.com/dots-energy/simulation-orchestrator/tree/main#readme).
+Alternatively a local cluster could be used for testing, for instance [kind](https://kind.sigs.k8s.io/). With kind and [kubectl](https://kubernetes.io/docs/tasks/tools/) installed run [deploy_dots.sh](https://github.com/dots-energy/simulation-orchestrator/blob/main/k8s/deploy_dots.sh) but with the `-k` flag. This will result in the same steps as above but will start by creating a cluster. For more information, and a test POST body for a test simulation, see the [Simulation Orchestrator README](https://github.com/EES-TUe/dots-simulation-orchestrator?tab=readme-ov-file#simulation-orchestrator-for-the-energy-system-microservices-cloud-simulator).
 
 ## Create Calculation Services
 A calculation service boilerplate project can be created using the (dots calculation service github template)[https://github.com/EES-TUe/Dots-calculation-service-template]
