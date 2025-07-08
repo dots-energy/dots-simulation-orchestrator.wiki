@@ -23,7 +23,7 @@ Each repository contains a README with more information.
 
 ### Calculation flow
 What happens when a simulation is started is described in a detailed the sequence diagram below:
-![dots sequence diagram](https://github.com/dots-energy/dots-simulation-orchestrator/blob/main/docs/dots_go-e_sequence_diagram.png)
+![dots sequence diagram](https://github.com/dots-energy/dots-simulation-orchestrator/blob/main/docs/images/static/dots_go-e_sequence_diagram.png)
 
 ## Installation
 To run a simulation a number of components needs to be up and running on Kubernetes. Secondly, docker images of the calculation services need to be available.
